@@ -1,0 +1,9 @@
+opencv-python
+Pillow
+exifread
+scipy
+PyWavelets
+numpy
+progressbar2
+matplotlib
+Flask
